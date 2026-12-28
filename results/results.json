@@ -1,0 +1,106 @@
+{
+ "matching": {
+  "exact": {
+   "precision": 0.9939,
+   "recall": 0.5531,
+   "persons": 193785,
+   "true_persons": 101814
+  },
+  "two groups": {
+   "precision": 0.0,
+   "recall": 0.9985,
+   "persons": 24665,
+   "true_persons": 101814,
+   "pairs": 2352814,
+   "seconds": 90.1
+  },
+  "+ housemates": {
+   "precision": 0.0641,
+   "recall": 0.9589,
+   "persons": 59790,
+   "true_persons": 101814,
+   "pairs": 2352814,
+   "seconds": 55.3
+  },
+  "+ namesakes": {
+   "precision": 0.8608,
+   "recall": 0.9809,
+   "persons": 99345,
+   "true_persons": 101814,
+   "pairs": 2352814,
+   "seconds": 27.8
+  },
+  "+ vague records may not connect": {
+   "precision": 0.9782,
+   "recall": 0.9232,
+   "persons": 113742,
+   "true_persons": 101814,
+   "pairs": 2352814,
+   "seconds": 31.8
+  }
+ },
+ "campaign": {
+  "exact": {
+   "sent": 61876,
+   "contacted_after_opt_out": 1810,
+   "of_opted_out": 8490,
+   "customers_contacted": 3297,
+   "blocked_without_reason": 99
+  },
+  "limit 0.02": {
+   "sent": 47416,
+   "contacted_after_opt_out": 144,
+   "of_opted_out": 6084,
+   "customers_contacted": 567,
+   "blocked_without_reason": 972
+  },
+  "limit 0.05": {
+   "sent": 47553,
+   "contacted_after_opt_out": 145,
+   "of_opted_out": 6084,
+   "customers_contacted": 568,
+   "blocked_without_reason": 789
+  },
+  "limit 0.1": {
+   "sent": 47646,
+   "contacted_after_opt_out": 143,
+   "of_opted_out": 6084,
+   "customers_contacted": 571,
+   "blocked_without_reason": 645
+  },
+  "limit 0.2": {
+   "sent": 47704,
+   "contacted_after_opt_out": 149,
+   "of_opted_out": 6084,
+   "customers_contacted": 573,
+   "blocked_without_reason": 565
+  },
+  "limit 0.5": {
+   "sent": 47815,
+   "contacted_after_opt_out": 165,
+   "of_opted_out": 6084,
+   "customers_contacted": 575,
+   "blocked_without_reason": 355
+  },
+  "limit 0.9": {
+   "sent": 47865,
+   "contacted_after_opt_out": 166,
+   "of_opted_out": 6084,
+   "customers_contacted": 578,
+   "blocked_without_reason": 274
+  },
+  "limit 0.99": {
+   "sent": 48040,
+   "contacted_after_opt_out": 316,
+   "of_opted_out": 6084,
+   "customers_contacted": 585,
+   "blocked_without_reason": 188
+  }
+ },
+ "records": 601665,
+ "different records": 366487,
+ "without contract rules": {
+  "sent": 54516,
+  "against_a_contract": 11699
+ }
+}

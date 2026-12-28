@@ -1,0 +1,40 @@
+{
+ "matching": {
+  "exact": {
+   "precision": 0.9937,
+   "recall": 0.5533,
+   "persons": 193375,
+   "true_persons": 101784
+  },
+  "+ vague records may not connect": {
+   "precision": 0.9765,
+   "recall": 0.9227,
+   "persons": 113570,
+   "true_persons": 101784,
+   "pairs": 2330208,
+   "seconds": 49.6
+  }
+ },
+ "campaign": {
+  "exact": {
+   "sent": 61796,
+   "contacted_after_opt_out": 1795,
+   "of_opted_out": 8239,
+   "customers_contacted": 3252,
+   "blocked_without_reason": 103
+  },
+  "limit 0.2": {
+   "sent": 47594,
+   "contacted_after_opt_out": 126,
+   "of_opted_out": 5953,
+   "customers_contacted": 570,
+   "blocked_without_reason": 601
+  }
+ },
+ "records": 599736,
+ "different records": 365444,
+ "without contract rules": {
+  "sent": 54443,
+  "against_a_contract": 11735
+ }
+}

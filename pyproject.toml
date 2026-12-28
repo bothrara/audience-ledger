@@ -1,0 +1,18 @@
+[project]
+name = "audience-ledger"
+version = "0.1.0"
+description = "Matches people across marketing data suppliers, honours opt-outs and supplier contracts, and can explain every name it mails"
+requires-python = ">=3.11"
+dependencies = ["pyspark==4.0.1", "delta-spark==4.0.0", "numpy", "pandas", "pyarrow", "pyyaml"]
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["audience"]
+[tool.setuptools.package-data]
+audience = ["*.yml"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

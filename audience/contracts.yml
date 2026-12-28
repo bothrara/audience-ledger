@@ -1,0 +1,15 @@
+# What each supplier allows. The campaign builder reads this file, so the rules and the code cannot drift apart.
+suppliers:
+  atlas:      {uses: [mail, phone], valid_days: 90}
+  northstar:  {uses: [mail],        valid_days: 45}
+  keystone:   {uses: [mail],        valid_days: 180, blocked_states: [CA]}
+  brightlead: {uses: [email],       valid_days: 60, consent_days: 540}
+# An opt-out closes these channels for the whole person, not only for the address or email on the request.
+opt_outs:
+  mail_preference: [mail]
+  email_unsubscribe: [email]
+  privacy_deletion: [mail, email, phone]
+  deceased: [mail, email, phone]
+matching:
+  same_person: 0.90      # joins two supplier records. A false join mixes up two people.
+  opt_out: 0.20          # blocks a person. A missed opt-out is worse than a lost prospect.
